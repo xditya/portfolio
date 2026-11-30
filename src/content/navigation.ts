@@ -19,6 +19,7 @@ export const footerLinks: NavItem[] = [
   { href: "/links", label: "Links" },
   { href: "/game", label: "Game" },
   { href: "/terms", label: "Terms" },
+  { href: "/privacy", label: "Privacy" },
 ];
 
 export type PalettePage = NavItem & {
