@@ -25,6 +25,23 @@ export type Project = {
 
 export const projects: Project[] = [
   {
+    name: "booth",
+    tagline: "A passport photo booth in your browser.",
+    summary:
+      "Drop in a photo and get one that passes: framed to a country's rules, background swapped, sized for the online form or laid out on a 4×6 print sheet. Runs entirely on your device.",
+    description:
+      "Drop in a photo and booth finds the face, levels it, crops it to a country's rules, swaps the background for a plain one and hands you a file that passes: a 300 dpi print, an upload sized and squeezed for the online form, or a 4×6 sheet with cut lines. Presets for 42 countries, including Indian portals like Passport Seva, PAN, UPSC, NEET and SSC with their exact pixel and KB limits. Live checks cover head height, eye line, tilt, exposure, expression and pose, and presets for authorities that reject edited photos start untouched. A signature tool and a batch resizer sit alongside. MediaPipe models run in WebAssembly, so nothing is uploaded; it works offline as a PWA, in English and Hindi.",
+    tech: ["TypeScript", "Next.js", "React", "MediaPipe", "WebAssembly"],
+    featuredTech: ["TypeScript", "Next.js", "MediaPipe"],
+    year: 2026,
+    github: "https://github.com/xditya/pictools",
+    url: "https://booth.xditya.me",
+    image: "/images/booth.png",
+    featured: true,
+    highlight: "On-device",
+    featuredOrder: 7,
+  },
+  {
     name: "Tomte",
     tagline: "A Windows 11 app that lives in the top edge of your screen.",
     summary:
